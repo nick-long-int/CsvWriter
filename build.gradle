@@ -24,7 +24,12 @@ dependencies {
 group = 'org.writer'
 version = '1.0-SNAPSHOT'
 description = 'csv'
-java.sourceCompatibility = JavaVersion.VERSION_1_8
+
+java{
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
 
 publishing {
     publications {
